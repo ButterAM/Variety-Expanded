@@ -1,0 +1,42 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {"model": "block/short_grass", "weight": 4000, "y": 0},
+        {"model": "block/short_grass", "weight": 4000, "y": 90},
+        {"model": "block/short_grass", "weight": 4000, "y": 180},
+        {"model": "block/short_grass", "weight": 4000, "y": 270},
+
+        {"model": "block/grass/short_grasses/very_short_grass", "weight": 4000, "y": 0},
+        {"model": "block/grass/short_grasses/very_short_grass", "weight": 4000, "y": 90},
+        {"model": "block/grass/short_grasses/very_short_grass", "weight": 4000, "y": 180},
+        {"model": "block/grass/short_grasses/very_short_grass", "weight": 4000, "y": 270},
+
+        {"model": "block/grass/short_grasses/taller_grass", "weight": 1000, "y": 0},
+        {"model": "block/grass/short_grasses/taller_grass", "weight": 1000, "y": 90},
+        {"model": "block/grass/short_grasses/taller_grass", "weight": 1000, "y": 180},
+        {"model": "block/grass/short_grasses/taller_grass", "weight": 1000, "y": 270},
+
+        {"model": "block/grass/short_grasses/grass_butterfly_red", "weight": 10, "y": 0},
+        {"model": "block/grass/short_grasses/grass_butterfly_red", "weight": 10, "y": 90},
+        {"model": "block/grass/short_grasses/grass_butterfly_red", "weight": 10, "y": 180},
+        {"model": "block/grass/short_grasses/grass_butterfly_red", "weight": 10, "y": 270},
+
+        {"model": "block/grass/short_grasses/grass_butterfly_yellow", "weight": 10, "y": 0},
+        {"model": "block/grass/short_grasses/grass_butterfly_yellow", "weight": 10, "y": 90},
+        {"model": "block/grass/short_grasses/grass_butterfly_yellow", "weight": 10, "y": 180},
+        {"model": "block/grass/short_grasses/grass_butterfly_yellow", "weight": 10, "y": 270},
+
+        {"model": "block/grass/short_grasses/grass_butterfly_admiral", "weight": 10, "y": 0},
+        {"model": "block/grass/short_grasses/grass_butterfly_admiral", "weight": 10, "y": 90},
+        {"model": "block/grass/short_grasses/grass_butterfly_admiral", "weight": 10, "y": 180},
+        {"model": "block/grass/short_grasses/grass_butterfly_admiral", "weight": 10, "y": 270},
+
+        {"model": "block/grass/short_grasses/grass_butterfly_genesis", "weight": 1, "y": 0},
+        {"model": "block/grass/short_grasses/grass_butterfly_genesis", "weight": 1, "y": 90},
+        {"model": "block/grass/short_grasses/grass_butterfly_genesis", "weight": 1, "y": 180},
+        {"model": "block/grass/short_grasses/grass_butterfly_genesis", "weight": 1, "y": 270}
+      ]
+    }
+  ]
+}

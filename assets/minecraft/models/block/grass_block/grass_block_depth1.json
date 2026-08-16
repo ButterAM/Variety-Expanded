@@ -1,0 +1,41 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"textures": {
+		"48_2": "block/grass_block/grass_block_depth"
+	},
+	"elements": [
+		{
+			"from": [2, 16.074, -2],
+			"to": [18, 16.074, 14],
+			"rotation": {"x": 0, "y": -147.5, "z": 0, "origin": [10, 16.075, 6]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 0], "texture": "#48_2"},
+				"east": {"uv": [0, 0, 16, 0], "texture": "#48_2"},
+				"south": {"uv": [0, 0, 16, 0], "texture": "#48_2"},
+				"west": {"uv": [0, 0, 16, 0], "texture": "#48_2"},
+				"up": {"uv": [8, 0, 16, 8], "texture": "#48_2", "cullface": "up", "tintindex": 0},
+				"down": {"uv": [8, 0, 16, 8], "texture": "#48_2", "cullface": "down"}
+			}
+		},
+		{
+			"from": [-3, 16.04, 3],
+			"to": [13, 16.04, 19],
+			"rotation": {"angle": -15, "axis": "y", "origin": [5, 16.05, 11]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 0], "texture": "#48_2"},
+				"east": {"uv": [0, 0, 16, 0], "texture": "#48_2"},
+				"south": {"uv": [0, 0, 16, 0], "texture": "#48_2"},
+				"west": {"uv": [0, 0, 16, 0], "texture": "#48_2"},
+				"up": {"uv": [8, 8, 16, 16], "texture": "#48_2", "cullface": "up", "tintindex": 0},
+				"down": {"uv": [8, 8, 16, 16], "texture": "#48_2", "cullface": "down"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 5.25, 0]
+		}
+	}
+}

@@ -1,0 +1,60 @@
+{
+  "multipart": [
+    {
+      "when": {"facing": "north"}, "apply": {"model": "block/flowers/pink_petals/pp1"}
+    },
+    {
+      "when": {"facing": "east"}, "apply": {"model": "block/flowers/pink_petals/pp1", "y": 90}
+    },
+    {
+      "when": {"facing": "south"}, "apply": {"model": "block/flowers/pink_petals/pp1", "y": 180}
+    },
+    {
+      "when": {"facing": "west"}, "apply": {"model": "block/flowers/pink_petals/pp1", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "flower_amount": "2|3|4"}, "apply": {"model": "block/flowers/pink_petals/pp2"}
+    },
+    {
+      "when": {"facing": "east", "flower_amount": "2|3|4"}, "apply": {"model": "block/flowers/pink_petals/pp2", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "flower_amount": "2|3|4"}, "apply": {"model": "block/flowers/pink_petals/pp2", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "flower_amount": "2|3|4"}, "apply": {"model": "block/flowers/pink_petals/pp2", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "flower_amount": "3|4"}, "apply": {"model": "block/flowers/pink_petals/pp3"}
+    },
+    {
+      "when": {"facing": "east", "flower_amount": "3|4"}, "apply": {"model": "block/flowers/pink_petals/pp3", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "flower_amount": "3|4"}, "apply": {"model": "block/flowers/pink_petals/pp3", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "flower_amount": "3|4"}, "apply": {"model": "block/flowers/pink_petals/pp3", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "flower_amount": "4"}, "apply": [
+        {"model": "block/flowers/pink_petals/pp4", "weight": 40000},
+        {"model": "block/phenomena/bliru", "weight": 1}
+      ]},
+    {
+      "when": {"facing": "east", "flower_amount": "4"}, "apply": [
+        {"model": "block/flowers/pink_petals/pp4", "y": 90, "weight": 40000},
+        {"model": "block/phenomena/bliru", "y": 90, "weight": 1}
+      ]},
+    {
+      "when": {"facing": "south", "flower_amount": "4"}, "apply": [
+        {"model": "block/flowers/pink_petals/pp4", "y": 180, "weight": 40000},
+        {"model": "block/phenomena/bliru", "y": 180, "weight": 1}
+      ]},
+    {
+        "when": {"facing": "west", "flower_amount": "4"}, "apply": [
+        {"model": "block/flowers/pink_petals/pp4", "y": 270, "weight": 40000},
+        {"model": "block/phenomena/bliru", "y": 270, "weight": 1}
+      ]}
+  ]
+}

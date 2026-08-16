@@ -1,0 +1,43 @@
+{
+  "multipart": [
+	{
+	  "apply": [
+		{"model": "block/natural/stone/stone1", "weight": 2},
+	    {"model": "block/natural/stone/stone2", "weight": 2},
+        {"model": "block/natural/stone/stone3", "weight": 1}
+	  ]
+	},
+	{
+	  "apply": [
+		{"model": "block/natural/ores/iron/iron_ore1", "weight": 4},
+		{"model": "block/natural/ores/iron/iron_ore2", "weight": 2},
+		{"model": "block/natural/ores/iron/iron_ore3", "weight": 1}
+	  ]
+	},
+	{
+	  "apply": [
+		{"model": "block/natural/stone/stone1", "weight": 100},
+
+	    {"model": "block/natural/ores/iron/rubble1", "weight": 1, "y": 0},
+		{"model": "block/natural/ores/iron/rubble1", "weight": 1, "y": 90},
+		{"model": "block/natural/ores/iron/rubble1", "weight": 1, "y": 180},
+		{"model": "block/natural/ores/iron/rubble1", "weight": 1, "y": 270},
+
+	    {"model": "block/natural/ores/iron/rubble2", "weight": 2, "y": 0},
+		{"model": "block/natural/ores/iron/rubble2", "weight": 2, "y": 90},
+		{"model": "block/natural/ores/iron/rubble2", "weight": 2, "y": 180},
+		{"model": "block/natural/ores/iron/rubble2", "weight": 2, "y": 270},
+
+        {"model": "block/natural/ores/iron/rubble3", "weight": 4, "y": 0},
+		{"model": "block/natural/ores/iron/rubble3", "weight": 4, "y": 90},
+		{"model": "block/natural/ores/iron/rubble3", "weight": 4, "y": 180},
+		{"model": "block/natural/ores/iron/rubble3", "weight": 4, "y": 270},
+
+		{"model": "block/natural/ores/iron/rubble4", "weight": 12, "y": 0},
+		{"model": "block/natural/ores/iron/rubble4", "weight": 12, "y": 90},
+		{"model": "block/natural/ores/iron/rubble4", "weight": 12, "y": 180},
+		{"model": "block/natural/ores/iron/rubble4", "weight": 12, "y": 270}
+	  ]
+	}
+  ]
+}

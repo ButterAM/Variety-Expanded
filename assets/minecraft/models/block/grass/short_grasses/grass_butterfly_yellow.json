@@ -1,0 +1,58 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"0": "block/grass/short_grasses",
+		"1": "block/other/insects",
+		"particle": "block/grass/short_grasses"
+	},
+	"elements": [
+		{
+			"from": [8, 0, -2],
+			"to": [8, 21, 18],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#0"},
+				"east": {"uv": [0, 6.5, 7.5, 16], "texture": "#0", "tintindex": 0},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#0"},
+				"west": {"uv": [0, 6.5, 7.5, 16], "texture": "#0", "tintindex": 0},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#0"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [8, 0, -2],
+			"to": [8, 21, 18],
+			"shade": false,
+			"rotation": {"x": 0, "y": 135, "z": 0, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#0"},
+				"east": {"uv": [0, 6.5, 7.5, 16], "texture": "#0", "tintindex": 0},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#0"},
+				"west": {"uv": [0, 6.5, 7.5, 16], "texture": "#0", "tintindex": 0},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#0"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 12, 2],
+			"to": [5, 16, 2],
+			"rotation": {"x": 16.47027, "y": -24.09293, "z": -21.8817, "origin": [2.5, 14, 2]},
+			"faces": {
+				"north": {"uv": [3, 0, 5.5, 2], "texture": "#1"},
+				"east": {"uv": [2, 0, 2, 4], "texture": "#1"},
+				"south": {"uv": [3, 0, 5.5, 2], "texture": "#1"},
+				"west": {"uv": [0, 0, 0, 4], "texture": "#1"},
+				"up": {"uv": [0, 0, 5, 0], "texture": "#1"},
+				"down": {"uv": [0, 2, 5, 2], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 5.25, 0]
+		}
+	}
+}

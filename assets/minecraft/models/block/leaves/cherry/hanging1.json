@@ -1,0 +1,41 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "block/leaves/cherry/hanging_cherry",
+		"particle": "block/leaves/cherry/hanging_cherry"
+	},
+	"elements": [
+		{
+			"from": [8, -13, 0],
+			"to": [8, 0, 16],
+			"rotation": {"angle": -27.5, "axis": "y", "origin": [8, -6.5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 12], "texture": "#0", "cullface": "down"},
+				"east": {"uv": [0, 0, 8, 6.5], "texture": "#0", "cullface": "down"},
+				"south": {"uv": [8, 0, 8, 12], "texture": "#0", "cullface": "down"},
+				"west": {"uv": [0, 0, 8, 6.5], "texture": "#0", "cullface": "down"},
+				"up": {"uv": [8, 0, 8, 16], "texture": "#0", "cullface": "down"},
+				"down": {"uv": [8, 0, 8, 16], "texture": "#0", "cullface": "down"}
+			}
+		},
+		{
+			"from": [8, -13, 0],
+			"to": [8, 0, 16],
+			"rotation": {"x": 180, "y": -85, "z": 180, "origin": [8, -6.5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 12], "texture": "#0", "cullface": "down"},
+				"east": {"uv": [8, 0, 16, 6.5], "texture": "#0", "cullface": "down"},
+				"south": {"uv": [8, 0, 8, 12], "texture": "#0", "cullface": "down"},
+				"west": {"uv": [8, 0, 16, 6.5], "texture": "#0", "cullface": "down"},
+				"up": {"uv": [8, 0, 8, 16], "texture": "#0", "cullface": "down"},
+				"down": {"uv": [8, 0, 8, 16], "texture": "#0", "cullface": "down"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 5.25, 0]
+		}
+	}
+}

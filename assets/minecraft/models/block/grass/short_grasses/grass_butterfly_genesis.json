@@ -1,0 +1,86 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"ambientocclusion": false,
+	"textures": {
+		"0": "block/other/insects",
+		"1": "block/effects/sparkle",
+		"2": "block/grass/short_grasses",
+		"particle": "block/other/insects"
+	},
+	"elements": [
+		{
+			"from": [8, 0, -2],
+			"to": [8, 21, 18],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#2"},
+				"east": {"uv": [0, 6.5, 7.5, 16], "texture": "#2", "tintindex": 0},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#2"},
+				"west": {"uv": [0, 6.5, 7.5, 16], "texture": "#2", "tintindex": 0},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#2"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#2"}
+			}
+		},
+		{
+			"from": [8, 0, -2],
+			"to": [8, 21, 18],
+			"shade": false,
+			"rotation": {"x": 0, "y": 135, "z": 0, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#2"},
+				"east": {"uv": [0, 6.5, 7.5, 16], "texture": "#2", "tintindex": 0},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#2"},
+				"west": {"uv": [0, 6.5, 7.5, 16], "texture": "#2", "tintindex": 0},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#2"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#2"}
+			}
+		},
+		{
+			"from": [3.50662, 17.45804, 9.46661],
+			"to": [10.50662, 23.45804, 9.46661],
+			"shade": false,
+			"light_emission": 12,
+			"rotation": {"x": -80.623, "y": -27.1102, "z": 25.61013, "origin": [7.00662, 20.45804, 9.46661]},
+			"faces": {
+				"north": {"uv": [0, 2.5, 3.5, 5.5], "texture": "#0"},
+				"east": {"uv": [2, 0, 2, 4], "texture": "#0"},
+				"south": {"uv": [0, 2.5, 3.5, 5.5], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 4], "texture": "#0"},
+				"up": {"uv": [0, 0, 5, 0], "texture": "#0"},
+				"down": {"uv": [0, 2, 5, 2], "texture": "#0"}
+			}
+		},
+		{
+			"from": [1.90796, 15.65042, 9.69446],
+			"to": [11.90796, 25.65042, 9.69446],
+			"shade": false,
+			"light_emission": 11,
+			"rotation": {"x": -84.98368, "y": -43.24496, "z": 35.35703, "origin": [6.90796, 20.65042, 9.69446]},
+			"faces": {
+				"north": {"uv": [7.5, 0.5, 0, 8], "texture": "#1"},
+				"east": {"uv": [2, 0, 2, 4], "texture": "#1"},
+				"south": {"uv": [0, 0.5, 7.5, 8], "texture": "#1"},
+				"west": {"uv": [0, 0, 0, 4], "texture": "#1"},
+				"up": {"uv": [0, 0, 5, 0], "texture": "#1"},
+				"down": {"uv": [0, 2, 5, 2], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 5.25, 0]
+		}
+	},
+	"groups": [
+		{
+			"name": "grass_butterfly_genesis",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

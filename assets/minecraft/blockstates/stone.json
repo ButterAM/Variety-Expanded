@@ -1,0 +1,62 @@
+{
+  "multipart": [
+	{
+	  "apply": [
+	    {"model": "block/natural/stone/stone1"},
+	    {"model": "block/natural/stone/stone2"},
+        {"model": "block/natural/stone/stone3"}
+	  ]
+	},
+	{
+	  "apply": [
+		{"model": "block/natural/stone/stone1", "weight": 75000},
+		
+	    {"model": "block/natural/stone/stone_layer1", "weight": 2500, "y": 0},
+		{"model": "block/natural/stone/stone_layer1", "weight": 2500, "y": 90},
+		{"model": "block/natural/stone/stone_layer1", "weight": 2500, "y": 180},
+		{"model": "block/natural/stone/stone_layer1", "weight": 2500, "y": 270},
+
+	    {"model": "block/natural/stone/stone_layer2", "weight": 1000, "y": 0},
+		{"model": "block/natural/stone/stone_layer2", "weight": 1000, "y": 90},
+		{"model": "block/natural/stone/stone_layer2", "weight": 1000, "y": 180},
+		{"model": "block/natural/stone/stone_layer2", "weight": 1000, "y": 270},
+
+        {"model": "block/natural/stone/stone_layer3", "weight": 333, "y": 0},
+		{"model": "block/natural/stone/stone_layer3", "weight": 333, "y": 90},
+		{"model": "block/natural/stone/stone_layer3", "weight": 333, "y": 180},
+		{"model": "block/natural/stone/stone_layer3", "weight": 333, "y": 270},
+
+		{"model": "block/phenomena/moai", "weight": 1, "y": 0},
+		{"model": "block/phenomena/moai", "weight": 1, "y": 90},
+		{"model": "block/phenomena/moai", "weight": 1, "y": 180},
+		{"model": "block/phenomena/moai", "weight": 1, "y": 270}
+
+	  ]
+	},
+	{
+	  "apply": [
+		{"model": "block/natural/stone/stone1", "weight": 350, "y": 0},
+
+	    {"model": "block/natural/stone/rubble1", "weight": 1, "y": 0},
+		{"model": "block/natural/stone/rubble1", "weight": 1, "y": 90},
+		{"model": "block/natural/stone/rubble1", "weight": 1, "y": 180},
+		{"model": "block/natural/stone/rubble1", "weight": 1, "y": 270},
+
+	    {"model": "block/natural/stone/rubble2", "weight": 2, "y": 0},
+		{"model": "block/natural/stone/rubble2", "weight": 2, "y": 90},
+		{"model": "block/natural/stone/rubble2", "weight": 2, "y": 180},
+		{"model": "block/natural/stone/rubble2", "weight": 2, "y": 270},
+
+        {"model": "block/natural/stone/rubble3", "weight": 2, "y": 0},
+		{"model": "block/natural/stone/rubble3", "weight": 2, "y": 90},
+		{"model": "block/natural/stone/rubble3", "weight": 2, "y": 180},
+		{"model": "block/natural/stone/rubble3", "weight": 2, "y": 270},
+
+		{"model": "block/natural/stone/rubble4", "weight": 4, "y": 0},
+		{"model": "block/natural/stone/rubble4", "weight": 4, "y": 90},
+		{"model": "block/natural/stone/rubble4", "weight": 4, "y": 180},
+		{"model": "block/natural/stone/rubble4", "weight": 4, "y": 270}
+	  ]
+	}
+  ]
+}

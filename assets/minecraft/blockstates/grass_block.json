@@ -1,0 +1,219 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {"model": "block/grass_block/grass_block_side_overlay"},
+        {"model": "block/grass_block/grass_block_side_overlay2"},
+        {"model": "block/grass_block/grass_block_side_overlay3"}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/grass_block_top", "weight": 8000, "y": 0},
+        {"model": "block/grass_block_top", "weight": 8000, "y": 90},
+        {"model": "block/grass_block_top", "weight": 8000, "y": 180},
+        {"model": "block/grass_block_top", "weight": 8000, "y": 270},
+
+        {"model": "block/grass_block/grass_block_depth_025", "weight": 3000, "y": 0},
+        {"model": "block/grass_block/grass_block_depth_025", "weight": 3000, "y": 90},
+        {"model": "block/grass_block/grass_block_depth_025", "weight": 3000, "y": 180},
+        {"model": "block/grass_block/grass_block_depth_025", "weight": 3000, "y": 270},
+
+        {"model": "block/grass_block/grass_block_depth_05", "weight": 3000, "y": 0},
+        {"model": "block/grass_block/grass_block_depth_05", "weight": 3000, "y": 90},
+        {"model": "block/grass_block/grass_block_depth_05", "weight": 3000, "y": 180},
+        {"model": "block/grass_block/grass_block_depth_05", "weight": 3000, "y": 270},
+
+        {"model": "block/grass_block/grass_block_depth_075", "weight": 3000, "y": 0},
+        {"model": "block/grass_block/grass_block_depth_075", "weight": 3000, "y": 90},
+        {"model": "block/grass_block/grass_block_depth_075", "weight": 3000, "y": 180},
+        {"model": "block/grass_block/grass_block_depth_075", "weight": 3000, "y": 270},
+
+        {"model": "block/grass_block/grass_block_depth_10", "weight": 3000, "y": 0},
+        {"model": "block/grass_block/grass_block_depth_10", "weight": 3000, "y": 90},
+        {"model": "block/grass_block/grass_block_depth_10", "weight": 3000, "y": 180},
+        {"model": "block/grass_block/grass_block_depth_10", "weight": 3000, "y": 270},
+
+        {"model": "block/grass_block/grass_block_depth1", "weight": 2000, "y": 0},
+        {"model": "block/grass_block/grass_block_depth1", "weight": 2000, "y": 90},
+        {"model": "block/grass_block/grass_block_depth1", "weight": 2000, "y": 180},
+        {"model": "block/grass_block/grass_block_depth1", "weight": 2000, "y": 270},
+
+        {"model": "block/grass_block/grass_block_depth2", "weight": 2000, "y": 0},
+        {"model": "block/grass_block/grass_block_depth2", "weight": 2000, "y": 90},
+        {"model": "block/grass_block/grass_block_depth2", "weight": 2000, "y": 180},
+        {"model": "block/grass_block/grass_block_depth2", "weight": 2000, "y": 270},
+
+        {"model": "block/flowers/yellow/tiny_yellow_batch", "weight": 250, "y": 0},
+        {"model": "block/flowers/yellow/tiny_yellow_batch", "weight": 250, "y": 90},
+        {"model": "block/flowers/yellow/tiny_yellow_batch", "weight": 250, "y": 180},
+        {"model": "block/flowers/yellow/tiny_yellow_batch", "weight": 250, "y": 270},
+
+        {"model": "block/flowers/yellow/small_yellow_batch", "weight": 200, "y": 0},
+        {"model": "block/flowers/yellow/small_yellow_batch", "weight": 200, "y": 90},
+        {"model": "block/flowers/yellow/small_yellow_batch", "weight": 200, "y": 180},
+        {"model": "block/flowers/yellow/small_yellow_batch", "weight": 200, "y": 270},
+
+        {"model": "block/flowers/yellow/medium_yellow_batch", "weight": 200, "y": 0},
+        {"model": "block/flowers/yellow/medium_yellow_batch", "weight": 200, "y": 90},
+        {"model": "block/flowers/yellow/medium_yellow_batch", "weight": 200, "y": 180},
+        {"model": "block/flowers/yellow/medium_yellow_batch", "weight": 200, "y": 270},
+
+        {"model": "block/flowers/yellow/big_yellow_batch", "weight": 200, "y": 0},
+        {"model": "block/flowers/yellow/big_yellow_batch", "weight": 200, "y": 90},
+        {"model": "block/flowers/yellow/big_yellow_batch", "weight": 200, "y": 180},
+        {"model": "block/flowers/yellow/big_yellow_batch", "weight": 200, "y": 270},
+
+        {"model": "block/flowers/yellow/corner_yellow_batch", "weight": 200, "y": 0},
+        {"model": "block/flowers/yellow/corner_yellow_batch", "weight": 200, "y": 90},
+        {"model": "block/flowers/yellow/corner_yellow_batch", "weight": 200, "y": 180},
+        {"model": "block/flowers/yellow/corner_yellow_batch", "weight": 200, "y": 270},
+
+        {"model": "block/flowers/yellow/full_yellow_batch", "weight": 150, "y": 0},
+        {"model": "block/flowers/yellow/full_yellow_batch", "weight": 150, "y": 90},
+        {"model": "block/flowers/yellow/full_yellow_batch", "weight": 150, "y": 180},
+        {"model": "block/flowers/yellow/full_yellow_batch", "weight": 150, "y": 270},
+
+        {"model": "block/flowers/white/tiny_white_batch", "weight": 150, "y": 0},
+        {"model": "block/flowers/white/tiny_white_batch", "weight": 150, "y": 90},
+        {"model": "block/flowers/white/tiny_white_batch", "weight": 150, "y": 180},
+        {"model": "block/flowers/white/tiny_white_batch", "weight": 150, "y": 270},
+
+        {"model": "block/flowers/white/small_white_batch", "weight": 100, "y": 0},
+        {"model": "block/flowers/white/small_white_batch", "weight": 100, "y": 90},
+        {"model": "block/flowers/white/small_white_batch", "weight": 100, "y": 180},
+        {"model": "block/flowers/white/small_white_batch", "weight": 100, "y": 270},
+
+        {"model": "block/flowers/white/medium_white_batch", "weight": 100, "y": 0},
+        {"model": "block/flowers/white/medium_white_batch", "weight": 100, "y": 90},
+        {"model": "block/flowers/white/medium_white_batch", "weight": 100, "y": 180},
+        {"model": "block/flowers/white/medium_white_batch", "weight": 100, "y": 270},
+
+        {"model": "block/flowers/white/big_white_batch", "weight": 100, "y": 0},
+        {"model": "block/flowers/white/big_white_batch", "weight": 100, "y": 90},
+        {"model": "block/flowers/white/big_white_batch", "weight": 100, "y": 180},
+        {"model": "block/flowers/white/big_white_batch", "weight": 100, "y": 270},
+
+        {"model": "block/flowers/white/corner_white_batch", "weight": 100, "y": 0},
+        {"model": "block/flowers/white/corner_white_batch", "weight": 100, "y": 90},
+        {"model": "block/flowers/white/corner_white_batch", "weight": 100, "y": 180},
+        {"model": "block/flowers/white/corner_white_batch", "weight": 100, "y": 270},
+
+        {"model": "block/flowers/white/full_white_batch", "weight": 40, "y": 0},
+        {"model": "block/flowers/white/full_white_batch", "weight": 40, "y": 90},
+        {"model": "block/flowers/white/full_white_batch", "weight": 40, "y": 180},
+        {"model": "block/flowers/white/full_white_batch", "weight": 40, "y": 270},
+        
+        {"model": "block/flowers/custom/hortensia/hortensia1", "weight": 15, "y": 0},
+        {"model": "block/flowers/custom/hortensia/hortensia1", "weight": 15, "y": 90},
+        {"model": "block/flowers/custom/hortensia/hortensia1", "weight": 15, "y": 180},
+        {"model": "block/flowers/custom/hortensia/hortensia1", "weight": 15, "y": 270},
+
+        {"model": "block/flowers/custom/hortensia/hortensia2", "weight": 10, "y": 0},
+        {"model": "block/flowers/custom/hortensia/hortensia2", "weight": 10, "y": 90},
+        {"model": "block/flowers/custom/hortensia/hortensia2", "weight": 10, "y": 180},
+        {"model": "block/flowers/custom/hortensia/hortensia2", "weight": 10, "y": 270},
+
+        {"model": "block/flowers/custom/hortensia/hortensia3", "weight": 8, "y": 0},
+        {"model": "block/flowers/custom/hortensia/hortensia3", "weight": 8, "y": 90},
+        {"model": "block/flowers/custom/hortensia/hortensia3", "weight": 8, "y": 180},
+        {"model": "block/flowers/custom/hortensia/hortensia3", "weight": 8, "y": 270},
+
+        {"model": "block/flowers/custom/anemone/anemone1", "weight": 15, "y": 0},
+        {"model": "block/flowers/custom/anemone/anemone1", "weight": 15, "y": 90},
+        {"model": "block/flowers/custom/anemone/anemone1", "weight": 15, "y": 180},
+        {"model": "block/flowers/custom/anemone/anemone1", "weight": 15, "y": 270},
+
+        {"model": "block/flowers/custom/anemone/anemone2", "weight": 10, "y": 0},
+        {"model": "block/flowers/custom/anemone/anemone2", "weight": 10, "y": 90},
+        {"model": "block/flowers/custom/anemone/anemone2", "weight": 10, "y": 180},
+        {"model": "block/flowers/custom/anemone/anemone2", "weight": 10, "y": 270},
+
+        {"model": "block/flowers/custom/anemone/anemone3", "weight": 8, "y": 0},
+        {"model": "block/flowers/custom/anemone/anemone3", "weight": 8, "y": 90},
+        {"model": "block/flowers/custom/anemone/anemone3", "weight": 8, "y": 180},
+        {"model": "block/flowers/custom/anemone/anemone3", "weight": 8, "y": 270},
+
+        {"model": "block/flowers/custom/moon_daisy", "weight": 5, "y": 0},
+        {"model": "block/flowers/custom/moon_daisy", "weight": 5, "y": 90},
+        {"model": "block/flowers/custom/moon_daisy", "weight": 5, "y": 180},
+        {"model": "block/flowers/custom/moon_daisy", "weight": 5, "y": 270},
+
+        {"model": "block/phenomena/rune", "weight": 1, "y": 0},
+        {"model": "block/phenomena/rune", "weight": 1, "y": 90},
+        {"model": "block/phenomena/rune", "weight": 1, "y": 180},
+        {"model": "block/phenomena/rune", "weight": 1, "y": 270}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/grass_block_top", "weight": 4500, "y": 0},
+        {"model": "block/grass_block_top", "weight": 4500, "y": 90},
+        {"model": "block/grass_block_top", "weight": 4500, "y": 180},
+        {"model": "block/grass_block_top", "weight": 4500, "y": 270},
+        
+        {"model": "block/ground/ground1", "weight": 40, "y": 0},
+        {"model": "block/ground/ground1", "weight": 40, "y": 90},
+        {"model": "block/ground/ground1", "weight": 40, "y": 180},
+        {"model": "block/ground/ground1", "weight": 40, "y": 270},
+
+        {"model": "block/ground/ground2", "weight": 40, "y": 0},
+        {"model": "block/ground/ground2", "weight": 40, "y": 90},
+        {"model": "block/ground/ground2", "weight": 40, "y": 180},
+        {"model": "block/ground/ground2", "weight": 40, "y": 270},
+
+        {"model": "block/ground/ground3", "weight": 40, "y": 0},
+        {"model": "block/ground/ground3", "weight": 40, "y": 90},
+        {"model": "block/ground/ground3", "weight": 40, "y": 180},
+        {"model": "block/ground/ground3", "weight": 40, "y": 270},
+
+        {"model": "block/ground/ground4", "weight": 20, "y": 0},
+        {"model": "block/ground/ground4", "weight": 20, "y": 90},
+        {"model": "block/ground/ground4", "weight": 20, "y": 180},
+        {"model": "block/ground/ground4", "weight": 20, "y": 270},
+
+        {"model": "block/ground/ground5", "weight": 20, "y": 0},
+        {"model": "block/ground/ground5", "weight": 20, "y": 90},
+        {"model": "block/ground/ground5", "weight": 20, "y": 180},
+        {"model": "block/ground/ground5", "weight": 20, "y": 270},
+
+        {"model": "block/ground/ground6", "weight": 20, "y": 0},
+        {"model": "block/ground/ground6", "weight": 20, "y": 90},
+        {"model": "block/ground/ground6", "weight": 20, "y": 180},
+        {"model": "block/ground/ground6", "weight": 20, "y": 270},
+
+        {"model": "block/extra/tiny_pebble", "weight": 10, "y": 0},
+        {"model": "block/extra/tiny_pebble", "weight": 10, "y": 90},
+        {"model": "block/extra/tiny_pebble", "weight": 10, "y": 180},
+        {"model": "block/extra/tiny_pebble", "weight": 10, "y": 270},
+
+        {"model": "block/extra/small_pebble", "weight": 8, "y": 0},
+        {"model": "block/extra/small_pebble", "weight": 8, "y": 90},
+        {"model": "block/extra/small_pebble", "weight": 8, "y": 180},
+        {"model": "block/extra/small_pebble", "weight": 8, "y": 270},
+
+        {"model": "block/extra/medium_pebble", "weight": 6, "y": 0},
+        {"model": "block/extra/medium_pebble", "weight": 6, "y": 90},
+        {"model": "block/extra/medium_pebble", "weight": 6, "y": 180},
+        {"model": "block/extra/medium_pebble", "weight": 6, "y": 270},
+
+        {"model": "block/extra/rubble_stick", "weight": 4, "y": 0},
+        {"model": "block/extra/rubble_stick", "weight": 4, "y": 90},
+        {"model": "block/extra/rubble_stick", "weight": 4, "y": 180},
+        {"model": "block/extra/rubble_stick", "weight": 4, "y": 270},
+
+        {"model": "block/extra/rubble_broken_stick", "weight": 2, "y": 0},
+        {"model": "block/extra/rubble_broken_stick", "weight": 2, "y": 90},
+        {"model": "block/extra/rubble_broken_stick", "weight": 2, "y": 180},
+        {"model": "block/extra/rubble_broken_stick", "weight": 2, "y": 270},
+
+        {"model": "block/extra/small_rubble_pile", "weight": 1, "y": 0},
+        {"model": "block/extra/small_rubble_pile", "weight": 1, "y": 90},
+        {"model": "block/extra/small_rubble_pile", "weight": 1, "y": 180},
+        {"model": "block/extra/small_rubble_pile", "weight": 1, "y": 270}
+      ]
+    }
+  ]
+}
+
+

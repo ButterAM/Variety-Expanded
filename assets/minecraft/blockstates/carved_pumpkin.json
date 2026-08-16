@@ -1,0 +1,71 @@
+{
+    "multipart": [
+    {
+        "apply": [
+            {"model": "block/natural/pumpkin/pumpkin_top1", "y": 0},
+            {"model": "block/natural/pumpkin/pumpkin_top1", "y": 90},
+            {"model": "block/natural/pumpkin/pumpkin_top1", "y": 180},
+            {"model": "block/natural/natural/pumpkin/pumpkin_top1", "y": 270},
+
+            {"model": "block/natural/pumpkin/pumpkin_top2", "y": 0},
+            {"model": "block/natural/pumpkin/pumpkin_top2", "y": 90},
+            {"model": "block/natural/pumpkin/pumpkin_top2", "y": 180},
+            {"model": "block/natural/pumpkin/pumpkin_top2", "y": 270}
+        ]
+    },
+    {
+        "apply": [
+            {"model": "block/natural/pumpkin/pumpkin1", "weight": 75},
+            {"model": "block/natural/pumpkin/pumpkin2", "weight": 60},
+            {"model": "block/natural/pumpkin/pumpkin3", "weight": 1},
+            {"model": "block/natural/pumpkin/pumpkin4", "weight": 1}
+        ]
+    },
+    {
+        "when": {"facing": "north"},
+        "apply": [
+            {"model": "block/natural/pumpkin/pumpkin_face1", "weight": 4000},
+            {"model": "block/natural/pumpkin/pumpkin_face2", "weight": 4000},
+            {"model": "block/natural/pumpkin/pumpkin_face3", "weight": 1000},
+            {"model": "block/natural/pumpkin/pumpkin_face4", "weight": 1000},
+            {"model": "block/natural/pumpkin/pumpkin_face_steve", "weight": 4},
+            {"model": "block/natural/pumpkin/pumpkin_face_clippy", "weight": 1}
+        ]
+    },
+    {
+        "when": {"facing": "east"},
+        "apply": [
+            {"model": "block/natural/pumpkin/pumpkin_face1", "weight": 4000, "y": 90},
+            {"model": "block/natural/pumpkin/pumpkin_face2", "weight": 4000, "y": 90},
+            {"model": "block/natural/pumpkin/pumpkin_face3", "weight": 1000, "y": 90},
+            {"model": "block/natural/pumpkin/pumpkin_face4", "weight": 1000, "y": 90},
+            {"model": "block/natural/pumpkin/pumpkin_face_steve", "weight": 4, "y": 90},
+            {"model": "block/natural/pumpkin/pumpkin_face_clippy", "weight": 1, "y": 90}
+        ]
+    },
+    {
+        "when": {"facing": "south"},
+        "apply": [
+            {"model": "block/natural/pumpkin/pumpkin_face1", "weight": 4000, "y": 180},
+            {"model": "block/natural/pumpkin/pumpkin_face2", "weight": 4000, "y": 180},
+            {"model": "block/natural/pumpkin/pumpkin_face3", "weight": 1000, "y": 180},
+            {"model": "block/natural/pumpkin/pumpkin_face4", "weight": 1000, "y": 180},
+            {"model": "block/natural/pumpkin/pumpkin_face_steve", "weight": 4, "y": 180},
+            {"model": "block/natural/pumpkin/pumpkin_face_clippy", "weight": 1, "y": 180}
+        ]
+    },
+    {
+        "when": {"facing": "west"},
+        "apply": [
+            {"model": "block/natural/pumpkin/pumpkin_face1", "weight": 4000, "y": 270},
+            {"model": "block/natural/pumpkin/pumpkin_face2", "weight": 4000, "y": 270},
+            {"model": "block/natural/pumpkin/pumpkin_face3", "weight": 1000, "y": 270},
+            {"model": "block/natural/pumpkin/pumpkin_face4", "weight": 1000, "y": 270},
+            {"model": "block/natural/pumpkin/pumpkin_face_steve", "weight": 4, "y": 270},
+            {"model": "block/natural/pumpkin/pumpkin_face_clippy", "weight": 1, "y": 270}
+        ]
+    }
+  ]
+}
+
+

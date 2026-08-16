@@ -1,0 +1,69 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {"model": "block/leaves/cherry/cherry_leaves1", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves1", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves1", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves1", "weight": 1, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/cherry/cherry_leaves2", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves2", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves2", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves2", "weight": 1, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/cherry/cherry_leaves3", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves3", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves3", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves3", "weight": 1, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/cherry/cherry_leaves4", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves4", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves4", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves4", "weight": 1, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/cherry/cherry_leaves5", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves5", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves5", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves5", "weight": 1, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/cherry/cherry_leaves6", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves6", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves6", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/cherry_leaves6", "weight": 1, "y": 270, "uvlock": true}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/leaves/cherry/cherry1", "weight": 1},
+        {"model": "block/leaves/cherry/cherry2", "weight": 2},
+        {"model": "block/leaves/cherry/cherry3", "weight": 2},
+        {"model": "block/leaves/cherry/cherry_bloom", "weight": 4},
+        {"model": "block/leaves/cherry/cherry_bloom2", "weight": 4}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/leaves/cherry/hanging1", "weight": 2, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging1", "weight": 2, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging1", "weight": 2, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging1", "weight": 2, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/cherry/hanging2", "weight": 2, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging2", "weight": 2, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging2", "weight": 2, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging2", "weight": 2, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/cherry/hanging3", "weight": 2, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging3", "weight": 2, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging3", "weight": 2, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging3", "weight": 2, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/cherry/hanging4", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging4", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging4", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/cherry/hanging4", "weight": 1, "y": 270, "uvlock": true}
+      ]
+    }
+  ]
+}

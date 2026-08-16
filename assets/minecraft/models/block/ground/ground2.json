@@ -1,0 +1,28 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "block/ground",
+		"particle": "block/ground"
+	},
+	"elements": [
+		{
+			"from": [0.17372, 16.25, 3.38006],
+			"to": [16.17372, 16.25, 13.38006],
+			"rotation": {"angle": 32.5, "axis": "y", "origin": [8.17372, 16.25, 8.38006]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 16, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 16, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 16, 0], "texture": "#0"},
+				"up": {"uv": [7, 0, 16, 5], "texture": "#0"},
+				"down": {"uv": [7, 0, 16, 5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 5.25, 0]
+		}
+	}
+}

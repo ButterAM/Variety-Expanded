@@ -1,0 +1,43 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"1": "block/nature_texture"
+	},
+	"elements": [
+		{
+			"from": [7.76565, 16, 1.84698],
+			"to": [8.76565, 17, 10.84698],
+			"rotation": {"x": 0, "y": -140, "z": 0, "origin": [8.26565, 16.5, 7.34698]},
+			"faces": {
+				"north": {"uv": [2, 3, 0, 5], "texture": "#1"},
+				"east": {"uv": [9, 0, 0, 1], "texture": "#1"},
+				"south": {"uv": [2, 3, 0, 5], "rotation": 90, "texture": "#1"},
+				"west": {"uv": [0, 0, 9, 1], "texture": "#1"},
+				"up": {"uv": [0, 0, 9, 1], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [9, 0, 0, 1], "rotation": 90, "texture": "#1"}
+			}
+		},
+		{
+			"from": [10.5, 17, 8.15],
+			"to": [10.5, 19, 10.15],
+			"rotation": {"x": -125, "y": -20, "z": 160, "origin": [10.61286, 18, 9.17465]},
+			"faces": {
+				"north": {"uv": [1, 2, 0, 3], "texture": "#1"},
+				"east": {"uv": [6, 3, 4, 5], "texture": "#1"},
+				"south": {"uv": [1, 2, 0, 3], "rotation": 90, "texture": "#1"},
+				"west": {"uv": [4, 3, 6, 5], "texture": "#1"},
+				"up": {"uv": [0, 2, 1, 3], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [1, 2, 0, 3], "rotation": 90, "texture": "#1"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "tiny_pebble",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [0, 1]
+		}
+	]
+}

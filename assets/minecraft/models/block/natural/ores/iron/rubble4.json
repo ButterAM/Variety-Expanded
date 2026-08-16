@@ -1,0 +1,59 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"1": "block/natural/ores/iron/iron1"
+	},
+	"elements": [
+		{
+			"from": [6.97979, -1.88257, -2.00796],
+			"to": [16.97979, 2.11743, 8.99204],
+			"rotation": {"x": 136.78094, "y": 70.91054, "z": -54.72833, "origin": [11.97979, 0.11743, 3.49204]},
+			"faces": {
+				"north": {"uv": [0, 10, 10, 14], "texture": "#1", "cullface": "down"},
+				"east": {"uv": [0, 10, 11, 14], "texture": "#1", "cullface": "down"},
+				"south": {"uv": [6, 10, 16, 14], "texture": "#1", "cullface": "down"},
+				"west": {"uv": [5, 10, 16, 14], "texture": "#1", "cullface": "down"},
+				"up": {"uv": [6, 5, 16, 16], "texture": "#1", "cullface": "down"},
+				"down": {"uv": [6, 0, 16, 11], "texture": "#1", "cullface": "down"}
+			}
+		},
+		{
+			"from": [7.42657, 2.19986, 11.06399],
+			"to": [14.42657, 9.19986, 15.06399],
+			"rotation": {"x": -96.76552, "y": -13.66702, "z": 88.49945, "origin": [3.92657, 5.19986, 8.56399]},
+			"faces": {
+				"north": {"uv": [2, 6, 9, 13], "texture": "#1", "cullface": "west"},
+				"east": {"uv": [0, 6, 4, 13], "texture": "#1", "cullface": "west"},
+				"south": {"uv": [7, 6, 14, 13], "texture": "#1", "cullface": "west"},
+				"west": {"uv": [12, 6, 16, 13], "texture": "#1", "cullface": "west"},
+				"up": {"uv": [7, 12, 14, 16], "texture": "#1", "cullface": "west"},
+				"down": {"uv": [7, 0, 14, 4], "texture": "#1", "cullface": "west"}
+			}
+		},
+		{
+			"from": [7.60063, 4.62033, 12.74705],
+			"to": [17.60063, 13.62033, 17.74705],
+			"rotation": {"x": -173.53375, "y": 8.94312, "z": 104.30819, "origin": [12.60063, 9.12033, 15.24705]},
+			"faces": {
+				"north": {"uv": [2, 6, 12, 15], "texture": "#1", "cullface": "south"},
+				"east": {"uv": [0, 6, 5, 15], "texture": "#1", "cullface": "south"},
+				"south": {"uv": [4, 6, 14, 15], "texture": "#1", "cullface": "south"},
+				"west": {"uv": [11, 6, 16, 15], "texture": "#1", "cullface": "south"},
+				"up": {"uv": [4, 11, 14, 16], "texture": "#1", "cullface": "south"},
+				"down": {"uv": [4, 0, 14, 5], "texture": "#1", "cullface": "south"}
+			}
+		}
+	],
+	"display": {},
+	"groups": [
+		{
+			"name": "rubble",
+			"origin": [0, 1, 2],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2]
+		}
+	]
+}

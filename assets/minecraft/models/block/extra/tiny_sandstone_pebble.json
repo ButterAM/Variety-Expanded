@@ -1,0 +1,56 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"1": "block/sandstone_texture"
+	},
+	"elements": [
+		{
+			"from": [7.25, 16, 7.93301],
+			"to": [9.25, 17, 9.93301],
+			"rotation": {"angle": -42.5, "axis": "y", "origin": [8.25, 16.5, 8.93301]},
+			"faces": {
+				"north": {"uv": [4, 2, 2, 3], "texture": "#1"},
+				"east": {"uv": [2, 2, 4, 3], "texture": "#1"},
+				"south": {"uv": [2, 3, 4, 4], "texture": "#1"},
+				"west": {"uv": [4, 2, 2, 3], "texture": "#1"},
+				"up": {"uv": [2, 2, 4, 4], "texture": "#1"},
+				"down": {"uv": [2, 2, 4, 4], "texture": "#1"}
+			}
+		},
+		{
+			"from": [10.07516, 16.25, 9.13802],
+			"to": [11.07516, 16.25, 10.13802],
+			"rotation": {"x": 0, "y": 70, "z": 0, "origin": [10.57516, 16.25, 9.63802]},
+			"faces": {
+				"north": {"uv": [11, 3, 12, 2], "texture": "#1"},
+				"east": {"uv": [11, 3, 12, 2], "texture": "#1"},
+				"south": {"uv": [11, 3, 12, 2], "texture": "#1"},
+				"west": {"uv": [12, 3, 13, 2], "texture": "#1"},
+				"up": {"uv": [13, 3, 14, 4], "texture": "#1"},
+				"down": {"uv": [13, 3, 14, 4], "texture": "#1"}
+			}
+		},
+		{
+			"from": [8.07516, 16.25, 6.13802],
+			"to": [9.07516, 16.25, 7.13802],
+			"rotation": {"x": 0, "y": 70, "z": 0, "origin": [8.57516, 16.25, 6.63802]},
+			"faces": {
+				"north": {"uv": [11, 3, 12, 2], "texture": "#1"},
+				"east": {"uv": [11, 3, 12, 2], "texture": "#1"},
+				"south": {"uv": [11, 3, 12, 2], "texture": "#1"},
+				"west": {"uv": [12, 3, 13, 2], "texture": "#1"},
+				"up": {"uv": [12, 6, 13, 7], "texture": "#1"},
+				"down": {"uv": [12, 6, 13, 7], "texture": "#1"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "tiny_pebble",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [0, 1, 2]
+		}
+	]
+}

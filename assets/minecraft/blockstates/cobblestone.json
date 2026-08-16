@@ -1,0 +1,11 @@
+{
+  "multipart": [
+	{
+	  "apply": [
+	    {"model": "block/natural/cobblestone/cobblestone"},
+	    {"model": "block/natural/cobblestone/cobblestone1"},
+        {"model": "block/natural/cobblestone/cobblestone2"}
+	  ]
+	}
+  ]
+}

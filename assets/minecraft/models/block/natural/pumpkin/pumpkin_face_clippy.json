@@ -1,0 +1,22 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "block/natural/pumpkin/pumpkin_face_clippy",
+		"particle": "block/natural/pumpkin/pumpkin_face_clippy"
+	},
+	"elements": [
+		{
+			"from": [0, 0, -0.025],
+			"to": [16, 16, -0.025],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, -0.025]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"east": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"up": {"uv": [0, 0, 16, 0], "texture": "#missing"},
+				"down": {"uv": [0, 2, 16, 2], "texture": "#missing"}
+			}
+		}
+	]
+}

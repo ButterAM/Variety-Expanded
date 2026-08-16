@@ -1,0 +1,34 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {"model": "block/leaves/oak/oak_leaves1", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/oak/oak_leaves1", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/oak/oak_leaves1", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/oak/oak_leaves1", "weight": 1, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/oak/oak_leaves2", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/oak/oak_leaves2", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/oak/oak_leaves2", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/oak/oak_leaves2", "weight": 1, "y": 270, "uvlock": true}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/leaves/oak/oak1", "weight": 2},
+        {"model": "block/leaves/oak/oak2", "weight": 1}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/leaves/oak/oak1", "weight": 3500},
+
+        {"model": "block/leaves/oak/apples1", "weight": 15},
+        {"model": "block/leaves/oak/apples2", "weight": 15},
+        {"model": "block/leaves/oak/apples3", "weight": 4},
+        {"model": "block/leaves/oak/apples4", "weight": 4},
+        {"model": "block/leaves/oak/apples5", "weight": 1}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"1": "block/natural/stone/stone1"
+	},
+	"elements": [
+		{
+			"from": [-5, 0, -2],
+			"to": [3, 8, 5],
+			"rotation": {"x": 31.44774, "y": 49.64936, "z": 1.93036, "origin": [-2, 1, 2]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 8], "texture": "#1", "cullface": "west"},
+				"east": {"uv": [0, 0, 7, 8], "texture": "#1", "cullface": "west"},
+				"south": {"uv": [1, 0, 9, 8], "texture": "#1", "cullface": "west"},
+				"west": {"uv": [0, 0, 7, 8], "texture": "#1", "cullface": "west"},
+				"up": {"uv": [1, 0, 9, 7], "texture": "#1", "cullface": "west"},
+				"down": {"uv": [1, 0, 9, 7], "texture": "#1", "cullface": "west"}
+			}
+		},
+		{
+			"from": [-8.6111, 4.34469, 4.65225],
+			"to": [2.3889, 13.34469, 15.65225],
+			"rotation": {"x": 179.16025, "y": -62.0125, "z": -172.14761, "origin": [-0.6111, 6.34469, 12.65225]},
+			"faces": {
+				"north": {"uv": [0, 0, 11, 9], "texture": "#1", "cullface": "west"},
+				"east": {"uv": [0, 0, 11, 9], "texture": "#1", "cullface": "west"},
+				"south": {"uv": [0, 0, 11, 9], "texture": "#1", "cullface": "west"},
+				"west": {"uv": [0, 0, 11, 9], "texture": "#1", "cullface": "west"},
+				"up": {"uv": [0, 0, 11, 11], "texture": "#1", "cullface": "west"},
+				"down": {"uv": [0, 0, 11, 11], "texture": "#1", "cullface": "west"}
+			}
+		},
+		{
+			"from": [1.3889, 11.34469, 6.65225],
+			"to": [11.3889, 18.34469, 13.65225],
+			"rotation": {"x": 2.10143, "y": -53.42349, "z": 14.38898, "origin": [8.3889, 13.34469, 10.65225]},
+			"faces": {
+				"north": {"uv": [0, 2, 10, 9], "texture": "#1", "cullface": "up"},
+				"east": {"uv": [0, 2, 7, 9], "texture": "#1", "cullface": "up"},
+				"south": {"uv": [1, 2, 11, 9], "texture": "#1", "cullface": "up"},
+				"west": {"uv": [7, 2, 14, 9], "texture": "#1", "cullface": "up"},
+				"up": {"uv": [1, 7, 11, 14], "texture": "#1", "cullface": "up"},
+				"down": {"uv": [1, 0, 11, 7], "texture": "#1", "cullface": "up"}
+			}
+		},
+		{
+			"from": [5.3889, -1.65531, 8.65225],
+			"to": [15.3889, 4.34469, 17.65225],
+			"rotation": {"x": 8.42703, "y": -30.3356, "z": 7.30244, "origin": [14.3889, 0.34469, 13.65225]},
+			"faces": {
+				"north": {"uv": [2, 3, 12, 9], "texture": "#1", "cullface": "down"},
+				"east": {"uv": [0, 3, 9, 9], "texture": "#1", "cullface": "down"},
+				"south": {"uv": [0, 3, 10, 9], "texture": "#1", "cullface": "down"},
+				"west": {"uv": [6, 3, 15, 9], "texture": "#1", "cullface": "down"},
+				"up": {"uv": [0, 6, 10, 15], "texture": "#1", "cullface": "down"},
+				"down": {"uv": [0, 0, 10, 9], "texture": "#1", "cullface": "down"}
+			}
+		},
+		{
+			"from": [4.3889, 4.34469, -7.34775],
+			"to": [9.3889, 13.34469, 1.65225],
+			"rotation": {"x": 177.37254, "y": -61.53282, "z": -161.61303, "origin": [9.3889, 6.34469, 0.65225]},
+			"faces": {
+				"north": {"uv": [3, 0, 8, 9], "texture": "#1", "cullface": "north"},
+				"east": {"uv": [1, 0, 10, 9], "texture": "#1", "cullface": "north"},
+				"south": {"uv": [1, 0, 6, 9], "texture": "#1", "cullface": "north"},
+				"west": {"uv": [0, 0, 9, 9], "texture": "#1", "cullface": "north"},
+				"up": {"uv": [1, 0, 6, 9], "texture": "#1", "cullface": "north"},
+				"down": {"uv": [1, 1, 6, 10], "texture": "#1", "cullface": "north"}
+			}
+		},
+		{
+			"from": [5.17663, 5.89036, -3.10267],
+			"to": [9.17663, 10.89036, 1.89733],
+			"rotation": {"x": 148.61047, "y": -81.42839, "z": 169.79955, "origin": [7.17663, 8.39036, -1.10267]},
+			"faces": {
+				"north": {"uv": [2, 1, 6, 6], "texture": "#1", "cullface": "north"},
+				"east": {"uv": [0, 1, 5, 6], "texture": "#1", "cullface": "north"},
+				"south": {"uv": [0, 1, 4, 6], "texture": "#1", "cullface": "north"},
+				"west": {"uv": [3, 1, 8, 6], "texture": "#1", "cullface": "north"},
+				"up": {"uv": [0, 3, 4, 8], "texture": "#1", "cullface": "north"},
+				"down": {"uv": [0, 0, 4, 5], "texture": "#1", "cullface": "north"}
+			}
+		}
+	],
+	"display": {},
+	"groups": [
+		{
+			"name": "rubble",
+			"origin": [0, 1, 2],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4, 5]
+		}
+	]
+}
