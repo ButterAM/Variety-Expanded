@@ -1,6 +1,7 @@
 {
 	"format_version": "1.21.11",
 	"credit": "Made with Blockbench",
+	"ambientocclusion": "false",
 	"textures": {
 		"0": "block/leaves/oak/oak_leaves1",
 		"particle": "block/leaves/oak/oak_leaves1"
