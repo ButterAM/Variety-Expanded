@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "block/blocks/tuff/polished_tuff_slab"
+    },
+    "type=top": {
+      "model": "block/blocks/tuff/polished_tuff_slab", "x": 180
+    },
+    "type=double": {
+      "model": "block/blocks/tuff/polished_tuff"
+    }
+  }
+}

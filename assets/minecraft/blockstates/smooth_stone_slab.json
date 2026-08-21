@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "block/blocks/smooth_stone/smooth_stone_slab"
+    },
+	  "type=top": {
+      "model": "block/blocks/smooth_stone/smooth_stone_slab", "x": 180
+    },
+    "type=double": {
+      "model": "block/blocks/smooth_stone/smooth_stone_double"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "multipart": [
+	{
+	  "apply": [
+	    {"model": "block/blocks/smooth_stone/smooth_stone"}
+	  ]
+	}
+  ]
+}
