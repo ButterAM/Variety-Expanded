@@ -1,0 +1,40 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {"model": "block/leaves/spruce/spruce_leaves1", "weight": 2, "y": 0, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves1", "weight": 2, "y": 90, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves1", "weight": 2, "y": 180, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves1", "weight": 2, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/spruce/spruce_leaves2", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves2", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves2", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves2", "weight": 1, "y": 270, "uvlock": true},
+
+        {"model": "block/leaves/spruce/spruce_leaves3", "weight": 1, "y": 0, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves3", "weight": 1, "y": 90, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves3", "weight": 1, "y": 180, "uvlock": true},
+        {"model": "block/leaves/spruce/spruce_leaves3", "weight": 1, "y": 270, "uvlock": true}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/leaves/spruce/spruce1", "weight": 4},
+        {"model": "block/leaves/spruce/spruce2", "weight": 1},
+        {"model": "block/leaves/spruce/spruce3", "weight": 1}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/leaves/spruce/spruce1", "weight": 425},
+
+        {"model": "block/leaves/spruce/pine1", "weight": 25},
+        {"model": "block/leaves/spruce/pine2", "weight": 20},
+        {"model": "block/leaves/spruce/pine3", "weight": 5},
+        {"model": "block/leaves/spruce/pine4", "weight": 4},
+        {"model": "block/leaves/spruce/pine5", "weight": 1}
+      ]
+    }
+  ]
+}

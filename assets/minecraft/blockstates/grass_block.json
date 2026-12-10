@@ -148,9 +148,6 @@
     {
       "apply": [
         {"model": "block/grass_block_top", "weight": 4500, "y": 0},
-        {"model": "block/grass_block_top", "weight": 4500, "y": 90},
-        {"model": "block/grass_block_top", "weight": 4500, "y": 180},
-        {"model": "block/grass_block_top", "weight": 4500, "y": 270},
         
         {"model": "block/ground/ground1", "weight": 40, "y": 0},
         {"model": "block/ground/ground1", "weight": 40, "y": 90},
@@ -211,6 +208,66 @@
         {"model": "block/extra/small_rubble_pile", "weight": 1, "y": 90},
         {"model": "block/extra/small_rubble_pile", "weight": 1, "y": 180},
         {"model": "block/extra/small_rubble_pile", "weight": 1, "y": 270}
+      ]
+    },
+    {
+      "apply": [
+        {"model": "block/grass_block_top", "weight": 4500, "y": 0},
+
+        {"model": "block/grass/leafy_grass/leafy_grass1", "weight": 100, "y": 0},
+        {"model": "block/grass/leafy_grass/leafy_grass1", "weight": 100, "y": 90},
+        {"model": "block/grass/leafy_grass/leafy_grass1", "weight": 100, "y": 180},
+        {"model": "block/grass/leafy_grass/leafy_grass1", "weight": 100, "y": 270},
+        
+        {"model": "block/grass/leafy_grass/leafy_grass2", "weight": 100, "y": 0},
+        {"model": "block/grass/leafy_grass/leafy_grass2", "weight": 100, "y": 90},
+        {"model": "block/grass/leafy_grass/leafy_grass2", "weight": 100, "y": 180},
+        {"model": "block/grass/leafy_grass/leafy_grass2", "weight": 100, "y": 270},
+
+        {"model": "block/grass/leafy_grass/leafy_grass3", "weight": 75, "y": 0},
+        {"model": "block/grass/leafy_grass/leafy_grass3", "weight": 75, "y": 90},
+        {"model": "block/grass/leafy_grass/leafy_grass3", "weight": 75, "y": 180},
+        {"model": "block/grass/leafy_grass/leafy_grass3", "weight": 75, "y": 270},
+
+        {"model": "block/grass/leafy_grass/leafy_grass4", "weight": 75, "y": 0},
+        {"model": "block/grass/leafy_grass/leafy_grass4", "weight": 75, "y": 90},
+        {"model": "block/grass/leafy_grass/leafy_grass4", "weight": 75, "y": 180},
+        {"model": "block/grass/leafy_grass/leafy_grass4", "weight": 75, "y": 270},
+
+        {"model": "block/grass/leafy_grass/leafy_grass5", "weight": 50, "y": 0},
+        {"model": "block/grass/leafy_grass/leafy_grass5", "weight": 50, "y": 90},
+        {"model": "block/grass/leafy_grass/leafy_grass5", "weight": 50, "y": 180},
+        {"model": "block/grass/leafy_grass/leafy_grass5", "weight": 50, "y": 270},
+
+        {"model": "block/grass/very_short_grass/very_short_grass1", "weight": 15, "y": 0},
+        {"model": "block/grass/very_short_grass/very_short_grass1", "weight": 15, "y": 90},
+        {"model": "block/grass/very_short_grass/very_short_grass1", "weight": 15, "y": 180},
+        {"model": "block/grass/very_short_grass/very_short_grass1", "weight": 15, "y": 270},
+        
+        {"model": "block/grass/very_short_grass/very_short_grass2", "weight": 15, "y": 0},
+        {"model": "block/grass/very_short_grass/very_short_grass2", "weight": 15, "y": 90},
+        {"model": "block/grass/very_short_grass/very_short_grass2", "weight": 15, "y": 180},
+        {"model": "block/grass/very_short_grass/very_short_grass2", "weight": 15, "y": 270},
+
+        {"model": "block/grass/very_short_grass/very_short_grass3", "weight": 10, "y": 0},
+        {"model": "block/grass/very_short_grass/very_short_grass3", "weight": 10, "y": 90},
+        {"model": "block/grass/very_short_grass/very_short_grass3", "weight": 10, "y": 180},
+        {"model": "block/grass/very_short_grass/very_short_grass3", "weight": 10, "y": 270},
+
+        {"model": "block/grass/very_short_grass/very_short_grass4", "weight": 10, "y": 0},
+        {"model": "block/grass/very_short_grass/very_short_grass4", "weight": 10, "y": 90},
+        {"model": "block/grass/very_short_grass/very_short_grass4", "weight": 10, "y": 180},
+        {"model": "block/grass/very_short_grass/very_short_grass4", "weight": 10, "y": 270},
+
+        {"model": "block/grass/very_short_grass/very_short_grass5", "weight": 5, "y": 0},
+        {"model": "block/grass/very_short_grass/very_short_grass5", "weight": 5, "y": 90},
+        {"model": "block/grass/very_short_grass/very_short_grass5", "weight": 5, "y": 180},
+        {"model": "block/grass/very_short_grass/very_short_grass5", "weight": 5, "y": 270},
+
+        {"model": "block/grass/very_short_grass/very_short_grass6", "weight": 5, "y": 0},
+        {"model": "block/grass/very_short_grass/very_short_grass6", "weight": 5, "y": 90},
+        {"model": "block/grass/very_short_grass/very_short_grass6", "weight": 5, "y": 180},
+        {"model": "block/grass/very_short_grass/very_short_grass6", "weight": 5, "y": 270}
       ]
     }
   ]

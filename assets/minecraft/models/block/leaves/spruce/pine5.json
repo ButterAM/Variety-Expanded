@@ -1,0 +1,43 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": "false",
+	"textures": {
+		"0": "block/leaves/spruce/pine5",
+		"particle": "block/leaves/spruce/pine5"
+	},
+	"elements": [
+		{
+			"from": [8, -16, 0],
+			"to": [8, 0, 16],
+			"rotation": {"x": 0, "y": 77.5, "z": 0, "origin": [8, -5.5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 12], "texture": "#0", "cullface": "down"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "down"},
+				"south": {"uv": [8, 0, 8, 12], "texture": "#0", "cullface": "down"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "down"},
+				"up": {"uv": [8, 0, 8, 16], "texture": "#0", "cullface": "down"},
+				"down": {"uv": [8, 0, 8, 16], "texture": "#0", "cullface": "down"}
+			}
+		},
+		{
+			"from": [8, -16, 0],
+			"to": [8, 0, 16],
+			"rotation": {"angle": 10, "axis": "y", "origin": [8, -5.5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 12], "texture": "#0", "cullface": "down"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "down"},
+				"south": {"uv": [8, 0, 8, 12], "texture": "#0", "cullface": "down"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "down"},
+				"up": {"uv": [8, 0, 8, 16], "texture": "#0", "cullface": "down"},
+				"down": {"uv": [8, 0, 8, 16], "texture": "#0", "cullface": "down"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 5.25, 0]
+		}
+	},
+	"cullface": "down"
+}
